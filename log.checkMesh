@@ -1,0 +1,106 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : checkMesh
+Date   : Apr 13 2026
+Time   : 10:05:57
+Host   : DESKTOP-0QJFTTN
+PID    : 565
+I/O    : uncollated
+Case   : /home/kaamil/OpenFOAM/kaamil-v2412/run/external_flow_golfball/golf_ball_test_case
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Check mesh...
+
+Time = 0
+
+Mesh stats 
+    points:           632401
+    faces:            1764410
+    internal faces:   1730545
+    cells:            570311
+    faces per cell:   6.12816
+    boundary patches: 3
+    point zones:      1
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     505006
+    prisms:        7699
+    wedges:        1363
+    pyramids:      8
+    tet wedges:    2212
+    tetrahedra:    18
+    polyhedra:     54005
+    Breakdown of polyhedra by number of faces:
+        faces   number of cells
+            4   7595
+            5   6941
+            6   9989
+            7   4571
+            8   1446
+            9   16626
+           12   3954
+           15   2758
+           18   125
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+                   Patch    Faces   Points  Surface topology
+                   inlet       49       64  ok (non-closed singly connected)
+                farfield     1505     1564  ok (non-closed singly connected)
+                golfBall    32311    40412      ok (closed singly connected)
+                    ".*"    33865    42012      ok (closed singly connected)
+
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    No cellZones found.
+
+Checking basic pointZone addressing...
+               PointZone  PointsBoundingBox
+            frozenPoints       0(1e+150 1e+150 1e+150) (-1e+150 -1e+150 -1e+150)
+
+Checking geometry...
+    Overall domain bounding box (-0.99 -0.35 -0.350006) (3.01 0.350002 0.350005)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (2.23546e-17 2.14579e-17 -3.05282e-16) OK.
+    Max cell openness = 7.03351e-16 OK.
+    Max aspect ratio = 21.4589 OK.
+    Minimum face area = 2.9219e-09. Maximum face area = 0.0100047.  Face area magnitudes OK.
+    Min volume = 9.63295e-13. Max volume = 0.00100028.  Total volume = 1.95996.  Cell volumes OK.
+    Mesh non-orthogonality Max: 64.9254 average: 9.02361
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 0.93667 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

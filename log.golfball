@@ -1,0 +1,124 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2412                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _b8cf4d35-20260127 OPENFOAM=2412 patch=260127 version=2412
+Arch   : "LSB;label=32;scalar=64"
+Exec   : simpleFoam
+Date   : Apr 13 2026
+Time   : 08:45:44
+Host   : DESKTOP-0QJFTTN
+PID    : 7444
+I/O    : uncollated
+Case   : /home/kaamil/OpenFOAM/kaamil-v2412/run/external_flow_golfball/golf_ball_test_case
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: convergence criteria
+    field p	 tolerance 0.0001
+    field U	 tolerance 0.0001
+    field "(k|omega|epsilon)"	 tolerance 0.0001
+
+Reading field p
+
+Reading field U
+
+Reading/calculating face flux field phi
+
+Selecting incompressible transport model Newtonian
+Selecting turbulence model type RAS
+Selecting RAS turbulence model kEpsilon
+RAS
+{
+    RASModel        kEpsilon;
+    turbulence      on;
+    printCoeffs     on;
+    Cmu             0.09;
+    C1              1.44;
+    C2              1.92;
+    C3              0;
+    sigmak          1;
+    sigmaEps        1.3;
+}
+
+No MRF models present
+
+No finite volume options present
+
+Starting time loop
+
+Time = 1
+
+smoothSolver:  Solving for Ux, Initial residual = 1, Final residual = 0.00375136, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.999995, Final residual = 0.00293765, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.999993, Final residual = 0.00143062, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.0317654, No Iterations 2
+time step continuity errors : sum local = 0.15883, global = -0.13389, cumulative = -0.13389
+smoothSolver:  Solving for epsilon, Initial residual = 0.0668142, Final residual = 0.00543428, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 1, Final residual = 0.0897996, No Iterations 1
+ExecutionTime = 2.58 s  ClockTime = 3 s
+
+Time = 2
+
+smoothSolver:  Solving for Ux, Initial residual = 0.273615, Final residual = 0.0256764, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 0.269268, Final residual = 0.014706, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 0.268359, Final residual = 0.0146631, No Iterations 1
+GAMG:  Solving for p, Initial residual = 0.561996, Final residual = 0.016828, No Iterations 2
+time step continuity errors : sum local = 0.104573, global = -0.0869319, cumulative = -0.220822
+smoothSolver:  Solving for epsilon, Initial residual = 0.00077279, Final residual = 4.09742e-05, No Iterations 1
+bounding epsilon, min: -0.947873 max: 104878 average: 1792.09
+smoothSolver:  Solving for k, Initial residual = 0.533535, Final residual = 0.0393266, No Iterations 1
+ExecutionTime = 4.08 s  ClockTime = 4 s
+
+Time = 3
+
+smoothSolver:  Solving for Ux, Initial residual = 1, Final residual = 0.0245576, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1, Final residual = 0.0236231, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1, Final residual = 0.023606, No Iterations 1
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.0309198, No Iterations 1
+time step continuity errors : sum local = 3.10535e+10, global = -2.5335e+09, cumulative = -2.5335e+09
+smoothSolver:  Solving for epsilon, Initial residual = 1, Final residual = 0.036615, No Iterations 1
+bounding epsilon, min: -8.59399e+11 max: 3.10472e+14 average: 1.04633e+10
+smoothSolver:  Solving for k, Initial residual = 1, Final residual = 0.0255554, No Iterations 1
+bounding k, min: -5.91728e+07 max: 3.82894e+13 average: 5.73556e+08
+ExecutionTime = 5.54 s  ClockTime = 6 s
+
+Time = 4
+
+smoothSolver:  Solving for Ux, Initial residual = 1, Final residual = 0.0581096, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 1, Final residual = 0.0425741, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 1, Final residual = 0.026059, No Iterations 2
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.0405799, No Iterations 2
+time step continuity errors : sum local = 7.36357e+30, global = 2.62998e+30, cumulative = 2.62998e+30
+smoothSolver:  Solving for epsilon, Initial residual = 1, Final residual = 0.067161, No Iterations 1
+bounding epsilon, min: -1.12157e+42 max: 8.5149e+43 average: 2.20366e+39
+smoothSolver:  Solving for k, Initial residual = 1, Final residual = 0.074506, No Iterations 1
+bounding k, min: -1.81352e+41 max: 4.11546e+43 average: 3.52457e+38
+ExecutionTime = 7.1 s  ClockTime = 7 s
+
+Time = 5
+
+smoothSolver:  Solving for Ux, Initial residual = 0.0736272, Final residual = 0.00349064, No Iterations 2
+smoothSolver:  Solving for Uy, Initial residual = 0.0859421, Final residual = 0.00266788, No Iterations 2
+smoothSolver:  Solving for Uz, Initial residual = 0.140193, Final residual = 0.00557227, No Iterations 2
+GAMG:  Solving for p, Initial residual = 1, Final residual = 0.0326169, No Iterations 2
+time step continuity errors : sum local = 4.01976e+78, global = 1.20531e+78, cumulative = 1.20531e+78
+smoothSolver:  Solving for epsilon, Initial residual = 1, Final residual = 0.0639652, No Iterations 1
+bounding epsilon, min: -3.85917e+118 max: 1.39091e+119 average: 2.01536e+114
+smoothSolver:  Solving for k, Initial residual = 1, Final residual = 0.0452445, No Iterations 1
+bounding k, min: -2.91932e+115 max: 4.38418e+116 average: 4.55746e+111
+ExecutionTime = 8.7 s  ClockTime = 9 s
+
+Time = 6
+
